@@ -25,7 +25,7 @@ program
   .option('-t, --token <token>', 'GitHub token (or use GITHUB_TOKEN env var)')
   .option(
     '-u, --upload',
-    'Upload via browser (uses your logged-in Edge session)',
+    'Upload via browser (dedicated Edge profile; sign in once when prompted)',
     false
   )
   .option('-o, --output <path>', 'Output path for image (default: <repo>.png)')
@@ -74,7 +74,7 @@ program
   .option('-t, --token <token>', 'GitHub token (or use GITHUB_TOKEN env var)')
   .option(
     '-u, --upload',
-    'Upload via browser (uses your logged-in Edge session)',
+    'Upload via browser (dedicated Edge profile; sign in once when prompted)',
     false
   )
   .option(
